@@ -1,4 +1,4 @@
-package main.java.ie.atu.devops;
+package ie.atu.devops;
 
 public class Calculator {
     // Addition
